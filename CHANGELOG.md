@@ -1,3 +1,4 @@
 # Changelog
 
 - 2026-02-17: add initial project scaffold
+- 2026-02-21: add tests for the allowlist
