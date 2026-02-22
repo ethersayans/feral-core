@@ -4,3 +4,4 @@
 - 2026-02-21: add tests for the allowlist
 - 2026-02-21: add whitelist merkle verification
 - 2026-02-21: add opensea metadata fields
+- 2026-02-22: add collection config
