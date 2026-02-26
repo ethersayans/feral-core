@@ -5,3 +5,4 @@
 - 2026-02-21: add whitelist merkle verification
 - 2026-02-21: add opensea metadata fields
 - 2026-02-22: add collection config
+- 2026-02-26: fix nonce handling in mint
