@@ -7,3 +7,4 @@
 - 2026-02-22: add collection config
 - 2026-02-26: fix nonce handling in mint
 - 2026-02-26: add frontend skeleton
+- 2026-02-27: add pinata upload helper
