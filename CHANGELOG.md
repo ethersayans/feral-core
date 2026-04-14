@@ -8,3 +8,4 @@
 - 2026-02-26: fix nonce handling in mint
 - 2026-02-26: add frontend skeleton
 - 2026-02-27: add pinata upload helper
+- 2026-04-14: update contract compiler
