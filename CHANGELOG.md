@@ -11,3 +11,4 @@
 - 2026-04-14: update contract compiler
 - 2026-04-15: add CI workflow
 - 2026-04-15: add tests for the allowlist
+- 2026-04-19: document deployment steps
